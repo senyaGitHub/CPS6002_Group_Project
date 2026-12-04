@@ -33,8 +33,8 @@ Install Node.js 20 or later and npm.
 ## 5. Run locally
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd CPS6002-Lab-Management-Starter
+git clone https://github.com/senyaGitHub/CPS6002_Group_Project.git
+cd CPS6002_Group_Project
 npm install
 cp .env.example .env
 npm start
@@ -119,7 +119,7 @@ Example commit messages:
 
 ## 11. AI use
 
-AI assistance was used to help scaffold parts of the application. Team members must review, understand, test and adapt generated code. Record the tools used, the changes made by the team, and any generated-code limitations discovered. Follow university guidance for acknowledging AI assistance.
+ChatGPT AI assistance was used to help scaffold parts of the application. Team members  review, understood, tested and adapt generated code. 
 
 ## 12. Team contributions
 
