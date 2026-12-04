@@ -1,0 +1,32 @@
+{
+  "name": "cps6002-laboratory-management",
+  "version": "1.0.0",
+  "description": "Laboratory Equipment and Maintenance Management System - CPS6002 test application",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand",
+    "test:coverage": "jest --coverage --runInBand",
+    "test:e2e": "playwright test",
+    "test:cucumber": "cucumber-js",
+    "lint": "eslint src tests"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "@playwright/test": "^1.51.0",
+    "eslint": "^9.22.0",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/unit/**/*.test.js", "**/tests/api/**/*.test.js"],
+    "collectCoverageFrom": ["src/**/*.js", "!src/server.js"],
+    "coverageDirectory": "coverage"
+  }
+}

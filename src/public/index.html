@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratory Equipment Management</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><h1>Lab Equipment Manager</h1><p>University laboratory operations</p></div>
+    <label class="role">Demo role
+      <select id="role">
+        <option>Admin</option><option>Technician</option><option>Academic</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <section class="stats" id="stats"></section>
+    <nav class="tabs">
+      <button class="tab active" data-view="equipment">Equipment</button>
+      <button class="tab" data-view="bookings">Bookings</button>
+      <button class="tab" data-view="faults">Faults</button>
+      <button class="tab" data-view="maintenance">Maintenance</button>
+    </nav>
+    <section id="content" class="panel"></section>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
