@@ -19,7 +19,8 @@ module.exports = defineConfig({
         timeout: 30000
     },
 
-    reporter: ['list', ['html', {
-        open: 'never'
-    }]]
+reporter: [
+    ['list'],
+    ['html', { open: 'never' }]
+]
 });
