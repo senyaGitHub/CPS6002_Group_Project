@@ -1,12 +1,9 @@
-# Initial risk register
-
-| ID | Risk | Impact | Likelihood | Priority | Planned mitigation |
-|---|---|---|---|---|---|
-| R-01 | Overlapping bookings accepted | High | Medium | High | Test time overlap and boundary cases |
-| R-02 | Unauthorised user changes records | High | Medium | High | Test API role enforcement |
-| R-03 | Invalid equipment data stored | Medium | High | High | Required-field and boundary tests |
-| R-04 | Related records lost unexpectedly | High | Medium | High | Test persistence and delete behaviour |
-| R-05 | API performance degrades under load | Medium | Medium | Medium | JMeter experiments |
-| R-06 | UI inaccessible or confusing | Medium | Medium | Medium | Keyboard, labels and usability checks |
-| R-07 | Integration breaks shared main branch | High | Medium | High | Feature branches, PR reviews and CI |
-
+Risk ID	Risk	Req.	Likelihood	Impact	Score
+R-01	Double booking of equipment	REQ-04	3	3	9
+R-02	Unauthorised equipment changes	REQ-09	3	3	9
+R-03	Invalid data stored	REQ-01	2	3	6
+R-04	Data lost after restart	REQ-10	2	3	6
+R-05	Fault reports fail to save	REQ-05	2	2	4
+R-06	Maintenance status is incorrect	REQ-07	2	2	4
+R-07	Slow API under load	REQ-08	2	2	4
+R-08	Search returns incorrect results	REQ-02	2	1	2

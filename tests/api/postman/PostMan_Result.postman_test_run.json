@@ -1,0 +1,249 @@
+{
+	"id": "320780f6-734e-4109-8195-947d2b1d7a54",
+	"name": "My Collection",
+	"timestamp": "2026-12-04T17:28:21.552Z",
+	"collection_id": "60734524-950c12f3-73fb-4b53-86c6-4f3e1851f017",
+	"folder_id": 0,
+	"environment_id": "60734524-4f5d6a3f-c7bf-4c2d-bd99-affd81cb91d6",
+	"totalPass": 6,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-04T17:28:20.628Z",
+	"totalFail": 1,
+	"results": [
+		{
+			"id": "7c3f2fff-77d1-4549-bdef-de6feccefdea",
+			"name": "PM-01",
+			"url": "http://localhost:3000/api/health",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "d5b8ea21-caaf-44fe-9936-c312e5ca76fb",
+			"name": "PM-02",
+			"url": "http://localhost:3000/api/equipment",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "4dc8ca13-65b3-4e2f-8f2f-fe7f5dfc794d",
+			"name": "PM-03",
+			"url": "http://localhost:3000/api/equipment",
+			"time": 20,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response is JSON": true,
+				"Created equipment has an id": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is JSON": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Created equipment has an id": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				20
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response is JSON": true,
+					"Created equipment has an id": true
+				}
+			]
+		},
+		{
+			"id": "4f447223-3fdc-4353-98f8-41fa8b352c33",
+			"name": "PM-04",
+			"url": "http://localhost:3000/api/bookings",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "1120f3d7-1ec8-4eb0-9fd2-99166258ac3f",
+			"name": "PM-05",
+			"url": "http://localhost:3000/api/bookings",
+			"time": 3,
+			"responseCode": {
+				"code": 409,
+				"name": "Conflict"
+			},
+			"tests": {
+				"Status code is 201": false,
+				"Response is JSON": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 0,
+					"fail": 1
+				},
+				"Response is JSON": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				3
+			],
+			"allTests": [
+				{
+					"Status code is 201": false,
+					"Response is JSON": true
+				}
+			]
+		},
+		{
+			"id": "c9e45e2e-6fe2-4cfc-836c-abc21924539d",
+			"name": "PM-06",
+			"url": "http://localhost:3000/api/faults",
+			"time": 15,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response is JSON": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is JSON": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				15
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response is JSON": true
+				}
+			]
+		},
+		{
+			"id": "a73618cf-1b14-436b-b51f-c886d3db170e",
+			"name": "PM-07",
+			"url": "http://localhost:3000/api/maintenance",
+			"time": 3,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				3
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "98ed5417-c7e2-4049-8914-3da9e4024a1f",
+			"name": "PM-08",
+			"url": "http://localhost:3000/api/dashboard",
+			"time": 5,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				5
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 55,
+	"collection": {
+		"requests": [
+			{
+				"id": "7c3f2fff-77d1-4549-bdef-de6feccefdea",
+				"method": "GET"
+			},
+			{
+				"id": "d5b8ea21-caaf-44fe-9936-c312e5ca76fb",
+				"method": "GET"
+			},
+			{
+				"id": "4dc8ca13-65b3-4e2f-8f2f-fe7f5dfc794d",
+				"method": "POST"
+			},
+			{
+				"id": "4f447223-3fdc-4353-98f8-41fa8b352c33",
+				"method": "GET"
+			},
+			{
+				"id": "1120f3d7-1ec8-4eb0-9fd2-99166258ac3f",
+				"method": "POST"
+			},
+			{
+				"id": "c9e45e2e-6fe2-4cfc-836c-abc21924539d",
+				"method": "POST"
+			},
+			{
+				"id": "a73618cf-1b14-436b-b51f-c886d3db170e",
+				"method": "GET"
+			},
+			{
+				"id": "98ed5417-c7e2-4049-8914-3da9e4024a1f",
+				"method": "GET"
+			}
+		]
+	}
+}

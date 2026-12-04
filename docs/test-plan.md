@@ -1,23 +1,53 @@
-# Test plan
+# Software Testing Plan
 
-## Objective
-Evaluate whether the Laboratory Equipment and Maintenance Management System meets its implemented requirements and handles invalid, boundary and unauthorised actions appropriately.
+## 1. Objective
 
-## Scope
-Equipment inventory, bookings, faults, maintenance, dashboard, persistence and demo-role permissions.
+The objective of this testing process is to evaluate the functionality, reliability, security and overall quality of the Laboratory Equipment and Maintenance Management System.
 
-## Test levels and tools
-- Unit/component: Jest.
-- Functional/integration: Postman and Supertest.
-- Acceptance/browser: Cucumber, Gherkin and Playwright.
-- Exploratory/usability/accessibility: documented manual sessions and browser checks.
-- Non-functional: JMeter performance experiments and focused security checks.
+## 2. Scope
 
-## Test design
-Use positive, negative and boundary-value cases. Prioritise booking conflicts, permissions, required fields and data integrity because failures in these areas have high impact.
+Testing will cover equipment management, equipment bookings, fault reporting, maintenance management, role-based permissions, dashboard functionality and data persistence.
 
-## Evidence
-For each test record an ID, requirement, preconditions, steps, expected result, actual result, pass/fail, date, tester and evidence path.
+## 3. Testing Strategy
 
-## Limitations
-This is a small student test environment with synthetic data and demo roles. Performance results must be interpreted in that context.
+- Unit testing using Jest.
+- Integration testing using Jest, Supertest and Postman.
+- Functional testing using Playwright and Cucumber.
+- Exploratory testing using structured testing sessions.
+- Regression testing using automated test suites.
+- Performance testing using Apache JMeter.
+- Basic security testing of input validation and role permissions.
+
+## 4. Test Design Techniques
+
+Boundary value analysis, equivalence partitioning and decision table testing will be used where appropriate to identify representative and potentially problematic inputs.
+
+## 5. Test Environment
+
+- Node.js 22
+- Express.js
+- SQLite
+- Chromium
+- Local application server
+- GitHub Actions
+
+Exact environment versions and hardware specifications will be recorded during testing.
+
+## 6. Entry Criteria
+
+- The application can be installed and executed.
+- Core application functionality is implemented.
+- Requirements are identified.
+- Testing tools are available.
+
+## 7. Exit Criteria
+
+- All high-priority requirements have been tested.
+- Critical defects have been resolved or explicitly documented.
+- Automated tests have been executed.
+- Test results and outstanding risks have been recorded.
+- A release recommendation has been produced.
+
+## 8. Responsibilities
+
+Each team member is responsible for their assigned testing area, recording results, investigating defects and contributing to the final evaluation.
