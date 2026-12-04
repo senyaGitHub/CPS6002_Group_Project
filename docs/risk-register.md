@@ -10,4 +10,3 @@
 | R-06 | UI inaccessible or confusing | Medium | Medium | Medium | Keyboard, labels and usability checks |
 | R-07 | Integration breaks shared main branch | High | Medium | High | Feature branches, PR reviews and CI |
 
-Review likelihood and impact after execution; record evidence and residual risk.
