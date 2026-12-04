@@ -1,0 +1,260 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "booking-management;retrieve-existing-bookings",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Retrieve existing bookings",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the booking API is available",
+            "match": {
+              "location": "features\\step_definitions\\bookings.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41630800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user requests all bookings",
+            "match": {
+              "location": "features\\step_definitions\\bookings.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3367600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the booking request should succeed",
+            "match": {
+              "location": "features\\step_definitions\\bookings.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1636199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@REQ-03",
+            "line": 3
+          },
+          {
+            "name": "@BDD-01",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "booking-management;reject-an-incomplete-booking",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Reject an incomplete booking",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "the booking API is available",
+            "match": {
+              "location": "features\\step_definitions\\bookings.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2719699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "the user submits an empty booking",
+            "match": {
+              "location": "features\\step_definitions\\bookings.steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4011499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the booking request should be rejected",
+            "match": {
+              "location": "features\\step_definitions\\bookings.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 100599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@REQ-03",
+            "line": 9
+          },
+          {
+            "name": "@BDD-02",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "booking-management",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Booking management",
+    "tags": [],
+    "uri": "features\\bookings.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "fault-management;retrieve-existing-fault-reports",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Retrieve existing fault reports",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the fault API is available",
+            "match": {
+              "location": "features\\step_definitions\\faults.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1464100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user requests all fault reports",
+            "match": {
+              "location": "features\\step_definitions\\faults.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1486100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "the fault request should succeed",
+            "match": {
+              "location": "features\\step_definitions\\faults.steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 757400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@REQ-05",
+            "line": 3
+          },
+          {
+            "name": "@BDD-03",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "fault-management;reject-an-incomplete-fault-report",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Reject an incomplete fault report",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "the fault API is available",
+            "match": {
+              "location": "features\\step_definitions\\faults.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1666200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "the user submits an empty fault report",
+            "match": {
+              "location": "features\\step_definitions\\faults.steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2203199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the fault request should be rejected",
+            "match": {
+              "location": "features\\step_definitions\\faults.steps.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 179399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@REQ-05",
+            "line": 9
+          },
+          {
+            "name": "@BDD-04",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "fault-management",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Fault management",
+    "tags": [],
+    "uri": "features\\faults.feature"
+  }
+]
