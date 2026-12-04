@@ -27,8 +27,7 @@ A small web application for managing university laboratory equipment, equipment 
 - GitHub Actions (planned continuous integration)
 
 ## 4. Requirements
-
-Install Node.js 20 or later and npm.
+App was tested on node version 22, we had issues when running on different versions so please stick to that.
 
 ## 5. Run locally
 
@@ -87,28 +86,17 @@ Pass the demo role using the `x-user-role` header (`Admin`, `Technician`, or `Ac
 
 Testing is to be implemented by the team in the following areas:
 
-1. Unit/component testing: Jest tests for validation and business rules.
-2. Functional/integration testing: Postman collection and API tests using Supertest/Newman where feasible.
-3. Exploratory/usability/accessibility testing: manual exploratory checklist and Playwright browser journeys.
-4. Non-functional testing: JMeter performance experiments, security checks and compatibility review.
+1. Unit/component testing: Jest tests for validation and business rules. - Abid Hossain
+2. Functional/integration testing: Postman collection and API tests using Supertest/Newman where feasible. - Arsenii Selivanov
+3. Exploratory/usability/accessibility testing: manual exploratory checklist and Playwright browser journeys. - Martin Dagys
+4. Non-functional testing: JMeter performance experiments, security checks and compatibility review. - Taha Ozdemir 
 
-Do not report planned tests as completed. Record actual test execution, results, defects and regression runs.
 
 ## 9. Repository workflow
 
 - Create a branch for each issue/task.
 - Commit logical changes with descriptive messages.
 - Open a pull request to `main`.
-- Request at least one teammate review.
-- Link the PR to its GitHub Issue.
-- Do not push directly to `main`.
-
-Example commit messages:
-
-- `feat: add equipment inventory API`
-- `feat: prevent overlapping equipment bookings`
-- `test: cover equipment validation`
-- `docs: record exploratory testing results`
 
 ## 10. Known limitations
 
@@ -120,12 +108,3 @@ Example commit messages:
 ## 11. AI use
 
 ChatGPT AI assistance was used to help scaffold parts of the application. Team members  review, understood, tested and adapt generated code. 
-
-## 12. Team contributions
-
-| Team member | Assigned responsibility | Evidence |
-|---|---|---|
-| Team leader | Integration, Jest, CI and risk-based testing | Add name, issues, commits and PRs |
-| Member 2 | API and Postman testing | Add name, collection and results |
-| Member 3 | Cucumber, Gherkin and Playwright | Add name, features and reports |
-| Member 4 | JMeter, exploratory and accessibility testing | Add name, plans and results |
