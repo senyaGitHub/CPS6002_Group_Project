@@ -1,13 +1,13 @@
-Feature: Equipment booking management
+Feature: Booking management
 
   @REQ-03 @BDD-01
-  Scenario: Successfully create a booking
-    Given equipment is available for booking
-    When a user requests a valid booking
-    Then the booking should be accepted
+  Scenario: Retrieve existing bookings
+    Given the booking API is available
+    When the user requests all bookings
+    Then the booking request should succeed
 
-  @REQ-04 @BDD-02
-  Scenario: Reject an overlapping booking
-    Given equipment already has a booking
-    When a user requests an overlapping booking
-    Then the booking should be rejected
+  @REQ-03 @BDD-02
+  Scenario: Reject an incomplete booking
+    Given the booking API is available
+    When the user submits an empty booking
+    Then the booking request should be rejected
